@@ -40,6 +40,9 @@ yarn-error.log*
 # allow example env file
 !.env.example
 
+# local progress notes
+/docs/PROGRESS.md
+
 # vercel
 .vercel
 
