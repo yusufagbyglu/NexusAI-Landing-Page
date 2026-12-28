@@ -1,27 +1,5 @@
 import { Button } from "@/components/ui/button";
-import {
-  AArrowUp,
-  Brain,
-  Galaxy,
-  Activity,
-  ZodiacAquarius,
-  AudioLines,
-  Bot,
-  User,
-  Sparkles,
-  CheckCircle2,
-} from "lucide-react";
-
-// Fictional companies — deliberately not real brand logos.
-// Showing real, unaffiliated brands here would imply a false partnership/endorsement.
-const LOGOS = [
-  { name: "Apex", Icon: AArrowUp },
-  { name: "Nexus", Icon: Brain },
-  { name: "Vortex", Icon: Galaxy },
-  { name: "Pulse", Icon: Activity },
-  { name: "Nova", Icon: ZodiacAquarius },
-  { name: "Echo", Icon: AudioLines },
-];
+import { Bot, User, Sparkles, CheckCircle2 } from "lucide-react";
 
 export function Hero() {
   return (
@@ -33,8 +11,8 @@ export function Hero() {
           <div className="space-y-6 lg:col-span-7">
             {/* Pill Badge */}
             <div className="inline-flex items-center gap-2 rounded-full border border-brand-main/20 bg-brand-muted px-3.5 py-1 text-xs font-medium text-brand-text">
-              <span className="flex h-2 w-2 rounded-full bg-brand-main animate-pulse"></span>
-              <span>Introducing NexusAI 2.0</span>
+              <span className="flex h-2 w-2 rounded-full bg-brand-main"></span>
+              <span>Concept project</span>
             </div>
 
             <h1 className="font-heading text-4xl font-bold leading-[1.1] tracking-tight text-foreground sm:text-5xl xl:text-6xl">
@@ -42,9 +20,9 @@ export function Hero() {
             </h1>
 
             <p className="max-w-xl text-base text-foreground/70 sm:text-lg leading-relaxed">
-              Automate up to 80% of your customer inquiries in minutes, lower
-              resolution times, and delight your customers with smart AI agents.
-              No coding required.
+              Answer repetitive questions from your own help content and hand
+              complex conversations to your team, with the full context
+              included.
             </p>
 
             <div className="flex flex-col gap-3 sm:flex-row sm:items-center pt-2">
@@ -88,7 +66,7 @@ export function Hero() {
                       </p>
                       <p className="text-xs text-success-text font-medium flex items-center gap-1">
                         <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
-                        Active • 24ms response
+                        Sample conversation
                       </p>
                     </div>
                   </div>
@@ -120,54 +98,13 @@ export function Hero() {
                         today by 4:00 PM.
                       </p>
                       <div className="flex items-center gap-1 text-xs text-success-text font-semibold">
-                        <CheckCircle2 className="w-3 h-3" /> Auto-resolved in
-                        1.2s
+                        <CheckCircle2 className="w-3 h-3" /> Answered from order
+                        data
                       </div>
                     </div>
                   </div>
                 </div>
-
-                {/* Live Stats Footer */}
-                <div className="pt-2 flex items-center justify-between text-xs text-foreground/60 border-t border-border-subtle">
-                  <span>
-                    Auto-resolution rate:{" "}
-                    <strong className="text-foreground">88.4%</strong>
-                  </span>
-                </div>
               </div>
-            </div>
-          </div>
-        </div>
-
-        {/* Social Proof: Infinite Logo Marquee */}
-        <div className="mt-20 lg:mt-28 border-t border-border-subtle pt-12">
-          <p className="pb-8 text-center text-xs font-semibold tracking-wider text-foreground/65 uppercase">
-            Trusted by over 10,000+ modern teams worldwide
-          </p>
-
-          {/* Edge-fade wrapper: overflow hidden + mask so the track fades in/out at the sides */}
-          <div
-            className="group relative overflow-hidden"
-            style={{
-              WebkitMaskImage:
-                "linear-gradient(to right, transparent, black 10%, black 90%, transparent)",
-              maskImage:
-                "linear-gradient(to right, transparent, black 10%, black 90%, transparent)",
-            }}
-          >
-            {/* Track: logo list duplicated once so the -50% loop is seamless */}
-            <div className="flex w-max animate-marquee items-center gap-16 group-hover:[animation-play-state:paused] sm:gap-20">
-              {[...LOGOS, ...LOGOS].map(({ name, Icon }, index) => (
-                <div
-                  key={`${name}-${index}`}
-                  className="flex shrink-0 items-center gap-2 text-foreground/60 hover:text-foreground transition-colors cursor-pointer"
-                >
-                  <Icon className="h-4 w-4 shrink-0" />
-                  <span className="text-sm font-semibold tracking-tight whitespace-nowrap">
-                    {name}
-                  </span>
-                </div>
-              ))}
             </div>
           </div>
         </div>

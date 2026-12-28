@@ -11,10 +11,10 @@ const PLANS = [
     annual: 0,
     priceLabel: "Free",
     features: [
-      "1,000 AI Generations / mo",
-      "Standard Neural Model",
-      "Basic Code Completion",
-      "Community Support",
+      "100 AI conversations / month",
+      "1 knowledge source",
+      "Website chat",
+      "Email support",
     ],
     highlighted: false,
   },
@@ -23,13 +23,11 @@ const PLANS = [
     name: "Professional",
     monthly: 19,
     annual: 15,
-    originalMonthly: 32,
-    originalAnnual: 25,
     features: [
-      "Unlimited Generations",
-      "Nexus Large Reasoning Model",
-      "Advanced Multi-modal Processing",
-      "Priority Support & API Access",
+      "2,000 AI conversations / month",
+      "Unlimited knowledge sources",
+      "Human handoff with full history",
+      "Conversation analytics",
     ],
     highlighted: true,
   },
@@ -38,13 +36,11 @@ const PLANS = [
     name: "Enterprise",
     monthly: 37,
     annual: 30,
-    originalMonthly: 49,
-    originalAnnual: 40,
     features: [
-      "Custom Fine-Tuned Models",
-      "Dedicated GPU Clusters",
-      "Enterprise SOC-2 Security",
-      "24/7 Technical Account Manager",
+      "10,000 AI conversations / month",
+      "Role-based access",
+      "Custom integrations",
+      "Priority support",
     ],
     highlighted: false,
   },
@@ -64,8 +60,8 @@ const Pricing = () => {
             Pricing
           </h2>
           <p className="text-lg text-foreground/70">
-            Scale your workflow with NexusAI. Choose a plan tailored to your
-            project goals and team requirements.
+            Start small and move up as your conversation volume grows. These
+            plans are examples for a concept product.
           </p>
         </div>
 
@@ -113,10 +109,6 @@ const Pricing = () => {
         <div className="grid max-w-md grid-cols-1 gap-8 mx-auto lg:max-w-full lg:grid-cols-3 items-stretch">
           {PLANS.map((plan) => {
             const price = billing === "monthly" ? plan.monthly : plan.annual;
-            const originalPrice =
-              billing === "monthly"
-                ? plan.originalMonthly
-                : plan.originalAnnual;
             const isFree = plan.id === "starter";
 
             return (
@@ -130,7 +122,7 @@ const Pricing = () => {
               >
                 {plan.highlighted && (
                   <span className="absolute -top-3.5 left-1/2 -translate-x-1/2 px-3 py-1 text-xs font-bold rounded-full bg-brand-main text-white shadow-sm uppercase tracking-wider">
-                    Most Popular
+                    Recommended
                   </span>
                 )}
 
@@ -155,11 +147,6 @@ const Pricing = () => {
                         {price}€
                       </span>
                       <span className="text-foreground/60 text-sm">/mo</span>
-                      {originalPrice && (
-                        <span className="text-xs line-through text-foreground/65">
-                          {originalPrice}€
-                        </span>
-                      )}
                     </p>
                   )}
 

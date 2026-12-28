@@ -27,11 +27,11 @@ export default function Footer() {
             </div>
             <div>
               <h2 className="font-heading text-xl font-bold text-foreground">
-                Stay ahead with Nexus AI!
+                Try the NexusAI newsletter demo
               </h2>
               <p className="mt-2 text-sm text-foreground/70 leading-relaxed">
-                Subscribe to our developer newsletter for model updates, API
-                enhancements, and AI engineering insights.
+                Submit the form to preview the welcome email, built with React
+                Email and rendered on the server.
               </p>
             </div>
           </div>
@@ -80,12 +80,12 @@ export default function Footer() {
         {/* Bottom Bar */}
         <div className="mt-10 border-t border-border-subtle pt-8">
           <p className="text-xs text-foreground/65">
-            &copy; {new Date().getFullYear()} Nexus AI Inc. All rights reserved.
+            &copy; {new Date().getFullYear()} NexusAI concept project
           </p>
         </div>
         <p className="mt-6 text-xs leading-relaxed text-foreground/65">
-          Nexus AI is a fictional company created as a portfolio project.
-          Testimonials, figures and pricing are placeholders.
+          NexusAI is a fictional product created as a portfolio project. The
+          testimonial, sample data, and pricing are examples.
         </p>
       </div>
     </footer>

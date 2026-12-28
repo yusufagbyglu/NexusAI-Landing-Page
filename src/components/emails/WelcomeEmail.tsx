@@ -22,7 +22,7 @@ export function WelcomeEmail({ email, themeMode = "dark" }: WelcomeEmailProps) {
   return (
     <Html lang="en">
       <Head />
-      <Preview>Welcome to Nexus AI (portfolio demo)</Preview>
+      <Preview>Welcome to NexusAI (portfolio demo)</Preview>
       <Body
         style={{
           backgroundColor: theme.bgMain,
@@ -50,7 +50,7 @@ export function WelcomeEmail({ email, themeMode = "dark" }: WelcomeEmailProps) {
               fontWeight: 700,
             }}
           >
-            Welcome to Nexus AI
+            Welcome to NexusAI
           </Heading>
 
           {/* Body Text: --dark.textSecondary or --light.foreground */}
@@ -76,7 +76,7 @@ export function WelcomeEmail({ email, themeMode = "dark" }: WelcomeEmailProps) {
               margin: "0 0 24px",
             }}
           >
-            Demo note: Nexus AI is a fictional product built as a portfolio
+            Demo note: NexusAI is a fictional product built as a portfolio
             project.
           </Text>
 

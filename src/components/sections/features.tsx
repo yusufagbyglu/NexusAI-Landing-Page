@@ -3,7 +3,6 @@ import {
   CircleCheckBig,
   Zap,
   Clock,
-  TrendingUp,
   CheckCircle,
   Workflow,
   MessageSquare,
@@ -19,8 +18,8 @@ const SECTION_1_FEATURES = [
 ];
 
 const SECTION_2_FEATURES = [
-  "One-click 150+ App Integrations",
-  "Multi-language Support (50+ Languages)",
+  "Help Desk, CRM, and Chat Integrations",
+  "Multi-language Support",
   "Custom AI Tone & Persona Settings",
 ];
 
@@ -48,19 +47,18 @@ export const Features = () => {
         <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-16">
           <div className="w-full lg:w-1/2 space-y-6">
             <h2 className="text-3xl sm:text-4xl font-extrabold text-foreground leading-tight">
-              Resolve tickets in seconds, not hours
+              Answer common questions without the wait
             </h2>
             <p className="text-lg text-foreground/70 leading-relaxed">
-              NexusAI instantly analyzes customer intent, pulls answers from
-              your knowledge base, and resolves repetitive tickets
-              automatically.
+              NexusAI identifies what the customer needs, finds the answer in
+              your knowledge base, and replies. Your team handles the rest.
             </p>
 
             <div className="pt-2 border-t border-border-subtle space-y-6">
               <FeatureList items={SECTION_1_FEATURES} />
               <p className="text-base text-foreground/60 leading-relaxed pt-2">
-                Deliver great service experiences fast — without the complexity
-                of traditional ITSM solutions.
+                When a question needs a person, the conversation moves to your
+                team with its history.
               </p>
             </div>
           </div>
@@ -70,10 +68,10 @@ export const Features = () => {
             <div className="w-full rounded-2xl border border-border bg-card p-6 shadow-xl space-y-5">
               <div className="flex items-center justify-between pb-3 border-b border-border-subtle">
                 <span className="text-xs font-bold uppercase tracking-wider text-brand-text">
-                  Real-time AI Analytics
+                  Support Analytics
                 </span>
                 <span className="inline-flex items-center gap-1 text-xs font-semibold text-success-text bg-emerald-500/10 px-2.5 py-1 rounded-full border border-emerald-500/20">
-                  <TrendingUp className="w-3 h-3" /> +65% Ticket Efficiency
+                  Sample data
                 </span>
               </div>
 
@@ -98,9 +96,7 @@ export const Features = () => {
                       <Clock className="w-3.5 h-3.5 text-blue-500" /> Avg First
                       Response Time
                     </span>
-                    <span className="font-mono text-success-text">
-                      1.2s (vs 45m human)
-                    </span>
+                    <span className="font-mono text-success-text">1.2s</span>
                   </div>
                   <div className="w-full h-2.5 rounded-full bg-border-subtle overflow-hidden">
                     <div className="h-full bg-emerald-500 rounded-full w-[94%]"></div>
@@ -121,7 +117,7 @@ export const Features = () => {
                 </div>
                 <p className="text-foreground/60 text-xs">
                   Knowledge base matched: &ldquo;Refund & Cancellation Policy
-                  v2&ldquo;
+                  v2&rdquo;
                 </p>
               </div>
             </div>
@@ -146,10 +142,14 @@ export const Features = () => {
 
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-8 w-full relative z-10">
                 {[
-                  { name: "Slack", icon: MessageSquare, status: "Connected" },
-                  { name: "Zendesk", icon: Layers, status: "Connected" },
                   {
-                    name: "Salesforce",
+                    name: "Team chat",
+                    icon: MessageSquare,
+                    status: "Connected",
+                  },
+                  { name: "Help desk", icon: Layers, status: "Connected" },
+                  {
+                    name: "CRM",
                     icon: ShieldCheck,
                     status: "Connected",
                   },
@@ -174,11 +174,11 @@ export const Features = () => {
 
           <div className="w-full lg:w-1/2 space-y-6">
             <h2 className="text-3xl sm:text-4xl font-extrabold text-foreground leading-tight">
-              Seamlessly connects with your existing tech stack
+              Designed to fit the tools you already use
             </h2>
             <p className="text-lg text-foreground/70 leading-relaxed">
-              Integrate NexusAI with Zendesk, Intercom, Salesforce, and Slack in
-              less than 5 minutes with zero technical setup.
+              Bring customer details into each conversation and send the outcome
+              back to your help desk, CRM, or team chat.
             </p>
 
             <div className="pt-2 border-t border-border-subtle">
