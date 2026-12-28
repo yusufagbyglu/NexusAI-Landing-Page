@@ -15,7 +15,6 @@ export const siteConfig = {
   themeColor: { light: "#ffffff", dark: "#0a0a0a" },
   brandColor: "#7c3aed",
   lastUpdated: "2026-12-28", // Only update when the content actually changes.
-  sameAs: [] as string[], // Add your real profile URLs here.
 } as const;
 
 export const absoluteUrl = (path = "/") =>

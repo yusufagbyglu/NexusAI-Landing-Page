@@ -1,6 +1,4 @@
 @import "tailwindcss";
-@import "tw-animate-css";
-@import "shadcn/tailwind.css";
 
 @custom-variant dark (&:where(.dark, .dark *));
 
@@ -103,12 +101,5 @@
     transition:
       background-color 0.3s ease,
       color 0.3s ease;
-  }
-}
-
-/* 5. Component Utilities */
-@layer components {
-  .btn-submit {
-    @apply bg-brand-main hover:bg-brand-hover text-white px-6 py-2 rounded-md font-medium transition-colors cursor-pointer;
   }
 }
