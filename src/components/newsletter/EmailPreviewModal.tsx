@@ -58,7 +58,7 @@ export function EmailPreviewModal({ html, onClose }: Props) {
           title="Welcome email preview"
           srcDoc={html}
           sandbox=""
-          className="h-[420px] w-full rounded-lg bg-white"
+          className="h-[420px] w-full rounded-lg"
         />
       </div>
     </dialog>
