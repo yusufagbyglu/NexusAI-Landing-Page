@@ -39,7 +39,10 @@ const FeatureList = ({ items }: { items: string[] }) => (
 
 export const Features = () => {
   return (
-    <section className="bg-bg-main w-full bg-panel-bg py-16 lg:py-24 border-y border-border-subtle transition-colors duration-300">
+    <section
+      id="features"
+      className="bg-bg-main w-full bg-panel-bg py-16 lg:py-24 border-y border-border-subtle transition-colors duration-300"
+    >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20 lg:space-y-28">
         {/* First Feature Block: With Analytics UI Mockup */}
         <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-16">

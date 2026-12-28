@@ -57,6 +57,7 @@ export default function Faq({
 }: FaqProps) {
   return (
     <section
+      id="faq"
       className={`w-full max-w-4xl mx-auto px-4 py-20 sm:py-28 text-foreground transition-colors duration-300 ${className}`}
     >
       {(title || subtitle) && (

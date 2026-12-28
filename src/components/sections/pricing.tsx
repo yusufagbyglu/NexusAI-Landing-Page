@@ -16,7 +16,6 @@ const PLANS = [
       "Basic Code Completion",
       "Community Support",
     ],
-    cta: "Get Started",
     highlighted: false,
   },
   {
@@ -32,7 +31,6 @@ const PLANS = [
       "Advanced Multi-modal Processing",
       "Priority Support & API Access",
     ],
-    cta: "Subscribe Now",
     highlighted: true,
   },
   {
@@ -48,7 +46,6 @@ const PLANS = [
       "Enterprise SOC-2 Security",
       "24/7 Technical Account Manager",
     ],
-    cta: "Contact Sales",
     highlighted: false,
   },
 ];
@@ -57,7 +54,10 @@ const Pricing = () => {
   const [billing, setBilling] = useState<"monthly" | "annual">("monthly");
 
   return (
-    <section className="py-20 lg:py-28 bg-panel-bg text-foreground transition-colors duration-300">
+    <section
+      id="pricing"
+      className="py-20 lg:py-28 bg-panel-bg text-foreground transition-colors duration-300"
+    >
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl">
         <div className="mb-12 space-y-4 text-center max-w-3xl mx-auto">
           <h2 className="font-heading text-3xl sm:text-4xl font-bold tracking-tight text-foreground">
@@ -186,15 +186,16 @@ const Pricing = () => {
                   </ul>
                 </div>
 
-                <button
+                <a
+                  href="#newsletter"
                   className={
                     plan.highlighted
-                      ? "w-full py-3 mt-8 text-sm font-semibold rounded-xl bg-brand-main text-white hover:bg-brand-hover transition-colors shadow-md shadow-brand-main/25 cursor-pointer"
-                      : "w-full py-3 mt-8 text-sm font-semibold rounded-xl border border-border bg-card text-card-foreground hover:bg-panel-bg transition-colors cursor-pointer"
+                      ? "block w-full py-3 text-center mt-8 text-sm font-semibold rounded-xl bg-brand-main text-white hover:bg-brand-hover transition-colors shadow-md shadow-brand-main/25"
+                      : "block w-full py-3 text-center mt-8 text-sm font-semibold rounded-xl border border-border bg-card text-card-foreground hover:bg-panel-bg transition-colors"
                   }
                 >
-                  {plan.cta}
-                </button>
+                  Get product updates
+                </a>
               </div>
             );
           })}

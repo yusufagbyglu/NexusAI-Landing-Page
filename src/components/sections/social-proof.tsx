@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { ArrowRight, Bot, Zap, TrendingUp, Clock } from "lucide-react";
 
 export function SocialProof() {
@@ -44,18 +43,12 @@ export function SocialProof() {
             </p>
 
             <div className="pt-2 flex flex-col sm:flex-row gap-5 text-sm font-semibold">
-              <Link
-                href="#"
+              <a
+                href="#features"
                 className="inline-flex items-center justify-center px-5 py-3 rounded-xl bg-brand-main text-white hover:bg-brand-hover transition-all shadow-sm shadow-brand-main/20"
               >
-                Read Case Studies <ArrowRight className="ml-2 h-4 w-4" />
-              </Link>
-              <Link
-                href="#"
-                className="inline-flex items-center justify-center px-5 py-3 rounded-xl bg-card border border-border text-foreground hover:bg-panel-bg transition-all shadow-sm"
-              >
-                Visit Trust Center
-              </Link>
+                See how it works <ArrowRight className="ml-2 h-4 w-4" />
+              </a>
             </div>
           </div>
 

@@ -26,24 +26,19 @@ export default function Header() {
           <Navbar />
 
           <div className="hidden md:flex items-center gap-4">
-            <Link
-              href="/login"
-              className="text-base font-medium text-foreground/80 hover:text-brand-text transition-colors"
-            >
-              Log in
-            </Link>
-            <Link
-              href="/signup"
+            <a
+              href="#newsletter"
               className="px-4 py-2 text-sm font-medium text-white bg-brand-main hover:bg-brand-hover rounded-lg transition-colors shadow-sm shadow-brand-main/20"
             >
-              Get started
-            </Link>
+              Get updates
+            </a>
           </div>
 
           <div className="md:hidden flex items-center">
             <button
               type="button"
               aria-label={isMobileMenuOpen ? "Close menu" : "Open menu"}
+              aria-expanded={isMobileMenuOpen}
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
               className="p-2 text-foreground/70 hover:bg-panel-bg rounded-lg transition-colors cursor-pointer"
             >
@@ -72,21 +67,16 @@ export default function Header() {
       {/* Mobile Menu */}
       {isMobileMenuOpen && (
         <div className="md:hidden border-t border-border-subtle bg-card">
-          <Navbar isMobile={true} />
+          <Navbar isMobile onNavigate={() => setIsMobileMenuOpen(false)} />
 
           <div className="px-4 pb-6 pt-2 flex flex-col gap-3">
-            <Link
-              href="/login"
-              className="block w-full text-center px-3 py-2 text-base font-medium text-foreground border border-border rounded-lg hover:bg-panel-bg transition-colors"
-            >
-              Log in
-            </Link>
-            <Link
-              href="/signup"
+            <a
+              href="#newsletter"
+              onClick={() => setIsMobileMenuOpen(false)}
               className="block w-full text-center px-3 py-2 text-base font-medium text-white bg-brand-main hover:bg-brand-hover rounded-lg transition-colors"
             >
-              Get Started
-            </Link>
+              Get updates
+            </a>
           </div>
         </div>
       )}

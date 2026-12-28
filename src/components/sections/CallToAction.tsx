@@ -1,4 +1,3 @@
-import React from "react";
 import {
   Sparkles,
   ArrowRight,
@@ -7,23 +6,7 @@ import {
   Zap,
 } from "lucide-react";
 
-interface CallToActionProps {
-  title?: string;
-  description?: string;
-  primaryBtnText?: string;
-  secondaryBtnText?: string;
-  onPrimaryClick?: () => void;
-  onSecondaryClick?: () => void;
-}
-
-export default function CallToAction({
-  title = "Ready to transform your customer support?",
-  description = "Join 10,000+ teams serving happy customers 24/7 with NexusAI. Start your 14-day free trial today.",
-  primaryBtnText = "Start Free Trial",
-  secondaryBtnText = "Schedule a Demo",
-  onPrimaryClick,
-  onSecondaryClick,
-}: CallToActionProps) {
+export default function CallToAction() {
   return (
     <section className="py-20 md:py-28 bg-bg-main overflow-hidden border-t border-border-subtle transition-colors duration-300">
       <div className="container mx-auto px-4 max-w-5xl">
@@ -36,28 +19,29 @@ export default function CallToAction({
           </div>
 
           <h2 className="font-heading text-3xl md:text-5xl font-bold leading-tight tracking-tight text-foreground max-w-3xl mx-auto relative z-10">
-            {title}
+            Ready to transform your customer support?
           </h2>
 
           <p className="text-foreground/70 text-base md:text-lg max-w-2xl mx-auto leading-relaxed relative z-10">
-            {description}
+            Join 10,000+ teams serving happy customers 24/7 with NexusAI. Start
+            your 14-day free trial today.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 relative z-10 pt-2">
-            <button
-              onClick={onPrimaryClick}
-              className="w-full sm:w-auto inline-flex items-center justify-center px-7 py-3.5 text-sm font-semibold text-white bg-brand-main hover:bg-brand-hover rounded-xl transition-all shadow-lg shadow-brand-main/20 cursor-pointer"
+            <a
+              href="#newsletter"
+              className="w-full sm:w-auto inline-flex items-center justify-center px-7 py-3.5 text-sm font-semibold text-white bg-brand-main hover:bg-brand-hover rounded-xl transition-all shadow-lg shadow-brand-main/20"
             >
-              {primaryBtnText}
+              Get product updates
               <ArrowRight className="w-4 h-4 ml-2" />
-            </button>
+            </a>
 
-            <button
-              onClick={onSecondaryClick}
-              className="w-full sm:w-auto inline-flex items-center justify-center px-7 py-3.5 text-sm font-semibold text-foreground bg-card border border-border hover:bg-panel-bg rounded-xl transition-colors shadow-sm cursor-pointer"
+            <a
+              href="#pricing"
+              className="w-full sm:w-auto inline-flex items-center justify-center px-7 py-3.5 text-sm font-semibold text-foreground bg-card border border-border hover:bg-panel-bg rounded-xl transition-colors shadow-sm"
             >
-              {secondaryBtnText}
-            </button>
+              Compare plans
+            </a>
           </div>
 
           <div className="pt-6 border-t border-border-subtle flex flex-wrap items-center justify-center gap-6 text-xs font-medium text-foreground/60 relative z-10">

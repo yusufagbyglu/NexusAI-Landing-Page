@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import {
   AArrowUp,
@@ -11,8 +10,6 @@ import {
   User,
   Sparkles,
   CheckCircle2,
-  ArrowRight,
-  ChevronRight,
 } from "lucide-react";
 
 // Fictional companies — deliberately not real brand logos.
@@ -35,10 +32,9 @@ export function Hero() {
           {/* Left Column: Heading & CTAs */}
           <div className="space-y-6 lg:col-span-7">
             {/* Pill Badge */}
-            <div className="inline-flex items-center gap-2 rounded-full border border-brand-main/20 bg-brand-muted px-3.5 py-1 text-xs font-medium text-brand-text transition-colors hover:bg-brand-main/20">
+            <div className="inline-flex items-center gap-2 rounded-full border border-brand-main/20 bg-brand-muted px-3.5 py-1 text-xs font-medium text-brand-text">
               <span className="flex h-2 w-2 rounded-full bg-brand-main animate-pulse"></span>
               <span>Introducing NexusAI 2.0</span>
-              <ChevronRight className="h-3.5 w-3.5" />
             </div>
 
             <h1 className="font-heading text-4xl font-bold leading-[1.1] tracking-tight text-foreground sm:text-5xl xl:text-6xl">
@@ -58,7 +54,7 @@ export function Hero() {
                 size="lg"
                 className="bg-brand-main hover:bg-brand-hover text-white shadow-lg shadow-brand-main/20"
               >
-                <Link href="/register">Start Free Trial</Link>
+                <a href="#features">Explore features</a>
               </Button>
 
               <Button
@@ -67,7 +63,7 @@ export function Hero() {
                 size="lg"
                 className="border-border bg-card text-foreground hover:bg-panel-bg shadow-sm"
               >
-                <Link href="/pricing">Pricing & FAQ</Link>
+                <a href="#pricing">View pricing</a>
               </Button>
             </div>
           </div>
@@ -136,9 +132,6 @@ export function Hero() {
                   <span>
                     Auto-resolution rate:{" "}
                     <strong className="text-foreground">88.4%</strong>
-                  </span>
-                  <span className="text-brand-text font-semibold flex items-center gap-0.5 hover:underline cursor-pointer">
-                    Live Demo <ArrowRight className="w-3 h-3" />
                   </span>
                 </div>
               </div>
