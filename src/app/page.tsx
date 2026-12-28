@@ -9,10 +9,10 @@ import CallToAction from "@/components/sections/CallToAction";
 import Footer from "@/components/shared/footer";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { faqItems } from "@/lib/faq";
-import { siteConfig } from "@/lib/site";
+import { absoluteUrl, siteConfig } from "@/lib/site";
 
 export default function Home() {
-  const url = "";
+  const url = absoluteUrl();
   return (
     <>
       <JsonLd
@@ -21,27 +21,22 @@ export default function Home() {
           "@graph": [
             {
               "@type": "Organization",
-              "@id": `${url}/#org`,
-              name: "NexusAI",
+              "@id": `${url}#org`,
+              name: siteConfig.name,
               url,
-              logo: `${url}/icon.png`,
-              // sameAs: [
-              //   "https://github.com/app_name",
-              //   "https://linkedin.com/company/app_name",
-              //   "https://twitter.com/app_name",
-              // ],
+              logo: absoluteUrl("/icon-512.png"),
             },
             {
               "@type": "WebSite",
-              "@id": `${url}/#website`,
+              "@id": `${url}#website`,
               url,
-              name: "NexusAI",
-              publisher: { "@id": `${url}/#org` },
-              inLanguage: "en",
+              name: siteConfig.name,
+              publisher: { "@id": `${url}#org` },
+              inLanguage: siteConfig.language,
             },
             {
               "@type": "SoftwareApplication",
-              name: "NexusAI",
+              name: siteConfig.name,
               applicationCategory: "BusinessApplication",
               operatingSystem: "Web",
               description: siteConfig.description,
