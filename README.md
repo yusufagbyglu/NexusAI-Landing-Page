@@ -55,7 +55,7 @@ Lighthouse scores for the live site, measured on December 28, 2026. Scores can v
 | Mobile  | 98          | 100           | 100            | 100 |
 | Desktop | 100         | 100           | 100            | 100 |
 
-Eleven Playwright tests cover section links, the mobile menu, the pricing switch, and the newsletter form.
+Eleven Playwright tests cover section links, the mobile menu, the pricing switch, and the newsletter form. GitHub Actions runs them, along with linting and type checking, on every push to `main` and on pull requests.
 
 ## Built with
 
@@ -78,8 +78,8 @@ Run the checks:
 
 ```bash
 pnpm lint
-pnpm exec tsc --noEmit
 pnpm build
+pnpm exec tsc --noEmit
 ```
 
 Run the tests. The first command downloads the test browser and is needed only once:
