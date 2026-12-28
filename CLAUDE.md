@@ -12,6 +12,7 @@ NexusAI is the landing page of a fictional AI customer support product, built as
 - `src/components/newsletter` and `src/components/emails`: demo subscription form and welcome email
 - `src/actions`: Server Actions
 - `src/lib`: site configuration, validation, and rate limiting
+- `tests`: Playwright tests for the main user flows
 
 ## Rules
 
@@ -33,3 +34,4 @@ A change is complete when these pass:
 - `pnpm lint`
 - `pnpm exec tsc --noEmit`
 - `pnpm build`
+- `pnpm test` (Playwright, runs against a production build)
