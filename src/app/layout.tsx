@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: siteConfig.title,
     description: siteConfig.description,
-    url: "/opengraph-image.png",
+    url: "/",
     siteName: siteConfig.name,
     locale: siteConfig.locale,
     type: "website",
@@ -35,7 +35,6 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: siteConfig.title,
     description: siteConfig.shortDescription,
-    images: ["/opengraph-image.png"],
   },
   robots: {
     index: true,
