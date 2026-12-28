@@ -55,10 +55,11 @@ export default function NewsletterForm() {
             className="w-full min-w-0 bg-transparent px-3 py-2 text-sm text-foreground placeholder:text-foreground/40 border-none focus:outline-none focus:ring-0"
           />
 
+          {/* aria-disabled keeps keyboard focus on the button while sending. */}
           <button
             type="submit"
-            disabled={isSubmitting}
-            className="shrink-0 rounded-lg bg-brand-main px-5 py-2.5 text-xs font-bold tracking-wide text-white uppercase hover:bg-brand-hover transition-colors cursor-pointer disabled:cursor-not-allowed disabled:opacity-60"
+            aria-disabled={isSubmitting}
+            className="shrink-0 rounded-lg bg-brand-main px-5 py-2.5 text-xs font-bold tracking-wide text-white uppercase hover:bg-brand-hover transition-colors cursor-pointer aria-disabled:cursor-not-allowed aria-disabled:opacity-60"
           >
             {isSubmitting ? "Sending..." : "Subscribe"}
           </button>

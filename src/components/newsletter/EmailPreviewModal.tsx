@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 import { X } from "lucide-react";
 
 interface Props {
@@ -9,29 +9,29 @@ interface Props {
 }
 
 export function EmailPreviewModal({ html, onClose }: Props) {
+  const dialogRef = useRef<HTMLDialogElement>(null);
+
+  // showModal() moves focus into the dialog, makes the page behind it inert,
+  // and closes on Escape. Closing returns focus to where it was.
   useEffect(() => {
-    if (!html) return;
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") onClose();
-    };
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, [html, onClose]);
+    const dialog = dialogRef.current;
+    if (html && dialog && !dialog.open) dialog.showModal();
+  }, [html]);
 
   if (!html) return null;
 
   return (
-    <div
-      role="dialog"
-      aria-modal="true"
+    <dialog
+      ref={dialogRef}
       aria-labelledby="email-preview-title"
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 p-4 backdrop-blur-sm"
-      onClick={onClose}
+      className="m-auto w-[calc(100%-2rem)] max-w-2xl rounded-2xl border border-border-subtle bg-panel-bg backdrop:bg-black/70 backdrop:backdrop-blur-sm"
+      onClose={onClose}
+      onClick={(e) => {
+        // The content fills the dialog, so only backdrop clicks target it.
+        if (e.target === e.currentTarget) e.currentTarget.close();
+      }}
     >
-      <div
-        className="w-full max-w-2xl rounded-2xl border border-border-subtle bg-panel-bg p-5"
-        onClick={(e) => e.stopPropagation()}
-      >
+      <div className="p-5">
         <div className="mb-4 flex items-start justify-between gap-4">
           <div>
             <h3
@@ -45,9 +45,10 @@ export function EmailPreviewModal({ html, onClose }: Props) {
             </p>
           </div>
           <button
-            onClick={onClose}
+            type="button"
+            onClick={() => dialogRef.current?.close()}
             aria-label="Close preview"
-            className="text-foreground/60 hover:text-brand-main transition-colors cursor-pointer"
+            className="-m-1 p-1 text-foreground/60 hover:text-brand-main transition-colors cursor-pointer"
           >
             <X className="h-5 w-5" />
           </button>
@@ -60,6 +61,6 @@ export function EmailPreviewModal({ html, onClose }: Props) {
           className="h-[420px] w-full rounded-lg bg-white"
         />
       </div>
-    </div>
+    </dialog>
   );
 }

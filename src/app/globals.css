@@ -92,6 +92,11 @@
     scroll-padding-top: 5rem;
   }
 
+  /* Stops the page behind an open dialog from scrolling. */
+  html:has(dialog[open]) {
+    overflow: hidden;
+  }
+
   body {
     background-color: var(--bg-main);
     color: var(--foreground);
