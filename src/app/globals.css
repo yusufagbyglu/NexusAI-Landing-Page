@@ -87,6 +87,11 @@
 
 /* 4. Base Styles */
 @layer base {
+  html {
+    /* Keeps section headings clear of the 5rem sticky header. */
+    scroll-padding-top: 5rem;
+  }
+
   body {
     background-color: var(--bg-main);
     color: var(--foreground);
