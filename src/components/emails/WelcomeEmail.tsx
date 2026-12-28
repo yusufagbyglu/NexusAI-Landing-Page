@@ -53,7 +53,7 @@ export function WelcomeEmail({ email, themeMode = "dark" }: WelcomeEmailProps) {
             Welcome to NexusAI
           </Heading>
 
-          {/* Body Text: --dark.textSecondary or --light.foreground */}
+          {/* Body Text: --dark.textMuted or --light.foreground */}
           <Text
             style={{
               color: themeMode === "dark" ? theme.textMuted : theme.foreground,
@@ -62,15 +62,14 @@ export function WelcomeEmail({ email, themeMode = "dark" }: WelcomeEmailProps) {
               margin: "0 0 16px",
             }}
           >
-            Hi {email}, thanks for subscribing to our developer newsletter.
-            You&apos;ll hear from us about model updates, API enhancements and
-            AI engineering insights.
+            Hi {email}, thanks for subscribing. You&apos;ll hear from us about
+            new features and practical ways to improve your customer support.
           </Text>
 
-          {/* Highlight / Brand Note: --brand-main color */}
+          {/* Highlight / Brand Note: --brand-text color */}
           <Text
             style={{
-              color: theme.brandMain,
+              color: theme.brandText,
               fontSize: 13,
               lineHeight: "20px",
               margin: "0 0 24px",

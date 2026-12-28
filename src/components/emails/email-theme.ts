@@ -5,7 +5,7 @@ export const emailTheme = {
     card: "#ffffff", // --card
     foreground: "#0f172a", // --foreground
     border: "#e2e8f0", // --border
-    brandMain: "#7c3aed", // --brand-main
+    brandText: "#7c3aed", // Readable brand color for text
     brandMuted: "#f5f3ff", // --brand-muted
     textMuted: "#64748b", // Muted text
   },
@@ -16,9 +16,8 @@ export const emailTheme = {
     foreground: "#f8fafc", // --foreground
     border: "#1e293b", // --border (Slate 800)
     borderSubtle: "#0f172a", // --border-subtle
-    brandMain: "#8b5cf6", // --brand-main (Violet 500)
+    brandText: "#a78bfa", // Readable brand color for text (Violet 400)
     brandMuted: "rgba(139, 92, 246, 0.1)",
-    textSecondary: "#b8bdd6", // Secondary text
-    textMuted: "#64748b", // Muted text
+    textMuted: "#b8bdd6", // Muted text
   },
 };
