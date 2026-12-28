@@ -41,12 +41,12 @@ export default function Footer() {
 
         <div className="flex flex-col gap-6 pt-10 sm:flex-row sm:items-center sm:justify-between">
           <nav aria-label="Footer">
-            <ul className="flex flex-wrap gap-x-8 gap-y-3 text-sm">
+            <ul className="flex flex-wrap gap-x-8 text-sm">
               {footerLinks.map((link) => (
                 <li key={link.href}>
                   <a
                     href={link.href}
-                    className="text-foreground/70 hover:text-brand-text transition-colors"
+                    className="inline-block py-2.5 text-foreground/70 hover:text-brand-text transition-colors"
                   >
                     {link.name}
                   </a>
@@ -59,7 +59,7 @@ export default function Footer() {
             href={REPOSITORY_URL}
             rel="noreferrer"
             target="_blank"
-            className="inline-flex items-center gap-2 text-sm text-foreground/70 hover:text-brand-text transition-colors"
+            className="inline-flex items-center gap-2 self-start py-2.5 text-sm text-foreground/70 sm:self-auto hover:text-brand-text transition-colors"
           >
             <svg
               className="size-4"

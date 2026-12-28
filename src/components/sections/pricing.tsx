@@ -83,7 +83,7 @@ const Pricing = () => {
             onClick={() =>
               setBilling((prev) => (prev === "monthly" ? "annual" : "monthly"))
             }
-            className="relative inline-flex h-7 w-13 items-center rounded-full bg-border transition-colors data-[state=on]:bg-brand-main cursor-pointer"
+            className="relative inline-flex h-7 w-13 items-center rounded-full bg-foreground/50 transition-colors data-[state=on]:bg-brand-main cursor-pointer"
             data-state={billing === "annual" ? "on" : "off"}
           >
             <span
