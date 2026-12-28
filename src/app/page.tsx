@@ -54,13 +54,15 @@ export default function Home() {
       />
 
       <Header />
-      <Hero />
-      <Features />
-      <HowItWorks />
-      <Testimonials />
-      <Pricing />
-      <Faq />
-      <CallToAction />
+      <main>
+        <Hero />
+        <Features />
+        <HowItWorks />
+        <Testimonials />
+        <Pricing />
+        <Faq />
+        <CallToAction />
+      </main>
       <Footer />
     </>
   );
