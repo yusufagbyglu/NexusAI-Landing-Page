@@ -181,7 +181,7 @@ const Pricing = () => {
                       : "block w-full py-3 text-center mt-8 text-sm font-semibold rounded-xl border border-border bg-card text-card-foreground hover:bg-panel-bg transition-colors"
                   }
                 >
-                  Get product updates
+                  Try the email demo
                 </a>
               </div>
             );

@@ -30,7 +30,7 @@ export default function Header() {
               href="#newsletter"
               className="px-4 py-2 text-sm font-medium text-white bg-brand-main hover:bg-brand-hover rounded-lg transition-colors shadow-sm shadow-brand-main/20"
             >
-              Get updates
+              Try the email demo
             </a>
           </div>
 
@@ -75,7 +75,7 @@ export default function Header() {
               onClick={() => setIsMobileMenuOpen(false)}
               className="block w-full text-center px-3 py-2 text-base font-medium text-white bg-brand-main hover:bg-brand-hover rounded-lg transition-colors"
             >
-              Get updates
+              Try the email demo
             </a>
           </div>
         </div>
