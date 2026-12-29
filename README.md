@@ -8,6 +8,8 @@ A responsive landing page for a fictional AI customer support product, with a wo
 
 ![NexusAI landing page in the dark theme](docs/screenshots/desktop-dark.png)
 
+Read the [case study](docs/case-study.md) for the problem, the main decision, and what I learned.
+
 ## Screenshots
 
 | Pricing, light theme                                                    | Welcome email preview                                                           | Mobile                                                                                 |
