@@ -101,3 +101,7 @@ src/
   lib/          Site configuration, FAQ content, validation, and rate limiting
 tests/          Playwright tests
 ```
+
+## Contact
+
+Built by Muhammed Yusuf Ağabeyoğlu. For a similar project, contact me on [Upwork](https://www.upwork.com/freelancers/~01451f89ba1ab4a1cc) or [LinkedIn](https://www.linkedin.com/in/muhammed-yusuf-agabeyoglu).
