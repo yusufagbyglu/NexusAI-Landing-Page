@@ -1,19 +1,24 @@
 import type { Metadata, Viewport } from "next";
-import { Geist, Bricolage_Grotesque } from "next/font/google";
+import localFont from "next/font/local";
 import { ThemeProvider } from "next-themes";
 import "./globals.css";
 import { cn } from "@/lib/utils";
 import { siteConfig } from "@/lib/site";
 
+// The fonts are stored in the project so that builds do not depend on Google Fonts.
+
 // Body font
-const geist = Geist({ subsets: ["latin"], variable: "--font-sans" });
+const geist = localFont({
+  src: "./fonts/geist-latin.woff2",
+  variable: "--font-sans",
+  weight: "100 900",
+});
 
 // Heading font
-const bricolage = Bricolage_Grotesque({
-  subsets: ["latin"],
+const bricolage = localFont({
+  src: "./fonts/bricolage-grotesque-latin.woff2",
   variable: "--font-heading",
-  weight: ["500", "600", "700", "800"],
-  display: "swap",
+  weight: "500 800",
 });
 
 export const metadata: Metadata = {
