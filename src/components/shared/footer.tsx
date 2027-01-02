@@ -13,10 +13,6 @@ const externalLinks = [
     href: "https://www.upwork.com/freelancers/~01451f89ba1ab4a1cc",
   },
   {
-    name: "LinkedIn",
-    href: "https://www.linkedin.com/in/muhammed-yusuf-agabeyoglu",
-  },
-  {
     name: "Source code",
     href: "https://github.com/yusufagbyglu/NexusAI-Landing-Page",
   },
